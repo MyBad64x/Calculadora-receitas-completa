@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<Head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width", initial-scale="1.0">
+    <title>Precificadora de receitas</title>
+    <link rel="stylesheet" href="style.css">
+</Head>
+<body>
+    <div class="container">
+        <h1>Precificadora para confeitaria</h1>
+        <p>Monte a receita e calcule o total gasto na produção</p>
+        
+        <!--Campo para colocar o nome do ingrediente.-->
+        <section class="formulario">
+            <div class="campo">
+                <label for="nomeingrediente">Nome do ingrediente:</label>
+                <input type="text" id="nomeingrediente">
+            </div>
+        
+        <!--Campo para preço da embalagem-->
+            <div class="linha-campos">
+                <div class="campo">
+                    <label for="precoembalagem">Preço Pago (R$):</label>
+                    <input type="number" id="precoembalagem">
+                </div>
+        
+        <!--Campo para o peso total-->
+            <div class=campo>
+                    <label for="pesototal">Peso embalagem (g/ml):</label>
+                    <input type="number" id="pesototal">
+            </div>
+
+        <!--Campo para o peso usado-->
+            <div class campo="campo">
+                    <label for="pesousado">Usado na receita (g/ml):</label>
+                    <input type="number" id="pesousado">
+            </div>
+        </div>
+
+        <button id="btnadicionar">Adicionar à receita</button>
+    </section>
+
+    <section class="lista-receita">
+        <h2>Ingredientes da receita</h2>
+        <table id="tabelaingredientes">
+            <thead>
+                <tr>
+                    <th>ingrediente</th>
+                    <th>Qtd. Usada</th>
+                    <th>Custo Proporcional</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="corpotabela">
+
+                </tbody>
+            </table>
+        </section>
+
+        <footer id="resumototal">
+            <h3>Custo total da receita:</h3>
+            <p id="custototalfinal">R$ 0,00</p>
+        </footer>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
